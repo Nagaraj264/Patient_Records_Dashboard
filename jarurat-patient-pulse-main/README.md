@@ -1,73 +1,102 @@
-# Welcome to your Lovable project
+# Jarurat Patient Pulse - Patient Management System
 
-## Project info
+A modern, responsive patient management system built with React and TypeScript. This application helps healthcare providers manage patient records, view patient details, and maintain comprehensive patient information.
 
-**URL**: https://lovable.dev/projects/e64267af-9afa-4244-b317-203246b9ecf4
+## Features
 
-## How can I edit this code?
+- **Patient Management**: Add, view, and manage patient records
+- **Search & Filter**: Search patients by name, contact, or email
+- **Patient Details**: Comprehensive patient information including:
+  - Personal details (name, age, gender, contact, email, address)
+  - Medical information (blood type, condition, last visit)
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Modern UI**: Built with shadcn/ui components and Tailwind CSS
 
-There are several ways of editing your application.
+## Screenshots
 
-**Use Lovable**
+The application includes:
+- Home page with overview
+- Patient records page with search functionality
+- Patient detail modals
+- Add new patient form
+- About page
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/e64267af-9afa-4244-b317-203246b9ecf4) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js (version 16 or higher)
+- npm or yarn package manager
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd jarurat-patient-pulse-main
+```
 
-Follow these steps:
+2. Install dependencies:
+```bash
+npm install
+```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+3. Start the development server:
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+4. Open your browser and navigate to `http://localhost:8080`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Available Scripts
 
-**Use GitHub Codespaces**
+- `npm run dev` - Start the development server
+- `npm run build` - Build the project for production
+- `npm run build:dev` - Build the project in development mode
+- `npm run lint` - Run ESLint to check for code issues
+- `npm run preview` - Preview the production build locally
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Technology Stack
 
-## What technologies are used for this project?
+- **Frontend Framework**: React 18
+- **Language**: TypeScript
+- **Build Tool**: Vite
+- **UI Components**: shadcn/ui
+- **Styling**: Tailwind CSS
+- **Routing**: React Router DOM
+- **State Management**: React Query (TanStack Query)
+- **Icons**: Lucide React
+- **Form Handling**: React Hook Form with Zod validation
 
-This project is built with:
+## Project Structure
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```
+src/
+├── api/                 # API layer and mock data
+├── components/          # Reusable UI components
+│   ├── ui/             # shadcn/ui components
+│   ├── Layout.tsx      # Main layout component
+│   ├── PatientCard.tsx # Patient card component
+│   └── ...
+├── hooks/              # Custom React hooks
+├── lib/                # Utility functions
+├── pages/              # Page components
+├── types/              # TypeScript type definitions
+└── main.tsx           # Application entry point
+```
 
-## How can I deploy this project?
+## Contributing
 
-Simply open [Lovable](https://lovable.dev/projects/e64267af-9afa-4244-b317-203246b9ecf4) and click on Share -> Publish.
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-## Can I connect a custom domain to my Lovable project?
+## License
 
-Yes, you can!
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Support
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+For support or questions, please open an issue in the repository or contact the development team.
